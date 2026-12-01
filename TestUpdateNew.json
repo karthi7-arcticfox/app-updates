@@ -8,6 +8,14 @@
         "Bugs are fixed",
         "New features are added"
       ],
+      "whatsNew_zh": [
+        "修复了已知问题",
+        "新增功能"
+      ],
+      "whatsNew_ja": [
+        "不具合を修正しました",
+        "新機能を追加しました"
+      ],
       "lastModified": "21/11/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/app-rk-release1.apk",
       "imageUrl": "https://yourserver.com/images/windows.png"
@@ -19,6 +27,14 @@
       "whatsNew": [
         "Bugs are fixed",
         "New features are added"
+      ],
+      "whatsNew_zh": [
+        "修复了已知问题",
+        "新增功能"
+      ],
+      "whatsNew_ja": [
+        "不具合を修正しました",
+        "新機能を追加しました"
       ],
       "lastModified": "21/11/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/app-rk-release.apk",
@@ -32,6 +48,14 @@
         "Improved connectivity",
         "UI enhancements"
       ],
+      "whatsNew_zh": [
+        "连接稳定性提升",
+        "界面优化"
+      ],
+      "whatsNew_ja": [
+        "接続性を改善しました",
+        "UI を改善しました"
+      ],
       "lastModified": "21/11/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/supermousesetup.exe",
       "imageUrl": "https://yourserver.com/images/android.png"
@@ -43,6 +67,14 @@
       "whatsNew": [
         "Improved connectivity",
         "UI enhancements"
+      ],
+      "whatsNew_zh": [
+        "连接稳定性提升",
+        "界面优化"
+      ],
+      "whatsNew_ja": [
+        "接続性を改善しました",
+        "UI を改善しました"
       ],
       "lastModified": "21/11/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/SuperMouseFlowApp.dmg",
@@ -56,6 +88,14 @@
         "Performance improvements",
         "Battery optimization"
       ],
+      "whatsNew_zh": [
+        "性能提升",
+        "电池续航优化"
+      ],
+      "whatsNew_ja": [
+        "パフォーマンスを改善しました",
+        "バッテリーを最適化しました"
+      ],
       "lastModified": "03/10/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/update.img",
       "imageUrl": "https://yourserver.com/images/firmware1.png"
@@ -68,6 +108,14 @@
         "Performance improvements",
         "Battery optimization"
       ],
+      "whatsNew_zh": [
+        "性能提升",
+        "电池续航优化"
+      ],
+      "whatsNew_ja": [
+        "パフォーマンスを改善しました",
+        "バッテリーを最適化しました"
+      ],
       "lastModified": "05/10/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/mt-firmware.zip",
       "imageUrl": "https://yourserver.com/images/firmware1.png"
@@ -79,6 +127,14 @@
       "whatsNew": [
         "Sensor accuracy improved",
         "Latency reduced"
+      ],
+      "whatsNew_zh": [
+        "传感器精度提升",
+        "延迟降低"
+      ],
+      "whatsNew_ja": [
+        "センサー精度を向上しました",
+        "遅延を低減しました"
       ],
       "lastModified": "19/05/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/BK3635_APP.bin",

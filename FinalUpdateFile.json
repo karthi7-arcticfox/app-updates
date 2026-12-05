@@ -63,18 +63,18 @@
     {
       "name": "Super Mouse Flow Point App",
       "platform": "mac",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "whatsNew": [
-        "Improved connectivity",
-        "UI enhancements"
+        "Language settings added",
+        "Improved performance"
       ],
       "whatsNew_zh": [
-        "连接稳定性提升",
-        "界面优化"
+        "新增语言设置",
+        "性能提升"
       ],
       "whatsNew_ja": [
-        "接続性を改善しました",
-        "UI を改善しました"
+        "言語設定を追加しました",
+        "パフォーマンスを改善しました"
       ],
       "lastModified": "21/11/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/SuperMouseFlowApp.dmg",

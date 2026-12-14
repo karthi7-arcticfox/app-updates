@@ -103,7 +103,7 @@
     {
       "name": "Super Mouse Android Firmware",
       "platform": "soc_MT",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "whatsNew": [
         "Performance improvements",
         "Battery optimization"
@@ -116,7 +116,7 @@
         "パフォーマンスを改善しました",
         "バッテリーを最適化しました"
       ],
-      "lastModified": "05/10/26",
+      "lastModified": "14/12/26",
       "downloadUrl": "https://pub-62e4d52ff021424abb863fdf3e0f3e94.r2.dev/mt-firmware.zip",
       "imageUrl": "https://yourserver.com/images/firmware1.png"
     },

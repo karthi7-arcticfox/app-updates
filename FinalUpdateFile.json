@@ -66,17 +66,14 @@
       "version": "1.0.6",
       "whatsNew": [
         "Added Codex integration and support",
-        "Enhanced workflow automation and connectivity",
         "Improved user interface and overall performance"
       ],
       "whatsNew_zh": [
         "新增 Codex 集成与支持",
-        "增强工作流程自动化和连接稳定性",
         "优化用户界面和整体性能"
       ],
       "whatsNew_ja": [
         "Codex 連携とサポートを追加しました",
-        "ワークフローの自動化と接続性を強化しました",
         "ユーザーインターフェースと全体的なパフォーマンスを改善しました"
       ],
       "lastModified": "05/12/26",
